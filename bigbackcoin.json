@@ -1,0 +1,21 @@
+{
+  "name": "BIGBACKCOIN",
+  "symbol": "BIGBACK",
+  "description": "BIGBACKCOIN ($BIGBACK) is a meme-only Solana token with no roadmap, no utility, and no promises of profit. It is purely for fun and may go to zero. Do not treat it as an investment.",
+  "image": "https://github.com/tortillalover/bigbackcoin/blob/main/bigbackcoin.png?raw=true",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Meme"
+    },
+    {
+      "trait_type": "Back Size",
+      "value": "Maximum"
+    }
+  ],
+  "extensions": {
+    "website": "",
+    "twitter": "",
+    "discord": ""
+  }
+}
